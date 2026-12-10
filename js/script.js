@@ -39,55 +39,108 @@ function exemple2()
 	let lesCartes = document.getElementsByTagName("li");
 
 	for(let i = 0; i < lesCartes.length; i++){
-		
+		lesCartes[i].className = "pique" + (i + 1);
 	}
 }
 
 //=================================================================
 function exemple3()
-{	
+{
 	retirerLesClasses();
+
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "coeur" + (i + 8);
+	}
 }
 
 //=================================================================
 function exemple4()
 { 	
 	retirerLesClasses();
+
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "carreau" + (6 - i);
+	}
 }
 
 //=================================================================
 function exemple5()
 {   
 	retirerLesClasses();
+
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "trefle" + (2 * i + 1);
+	}
 }
 //=================================================================
 function exemple6()
 {   
 	retirerLesClasses();
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "carreau" + (i % 3 + 1);
+	}
 }
 
 //=================================================================
 function exemple7()
 {   
 	retirerLesClasses();
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		let sorte;
+		if(i % 2 == 0){
+			sorte = "pique";
+		} else {
+			sorte = "coeur";
+		}
+		lesCartes[i].className = sorte + (i + 1);
+	}
 }
 
 //=================================================================
 function exemple8()
 {   
 	retirerLesClasses();
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "carreau" + (randNumber(13) + 1);
+	}
 }
 
 //=================================================================
 function exemple9()
 {   
 	retirerLesClasses();
+	let lesCartes = document.getElementsByTagName("li");
+
+	let depart = randNumber(8) + 1;   // entre 1 et 8, une seule fois
+
+	for(let i = 0; i < lesCartes.length; i++){
+		lesCartes[i].className = "pique" + (depart + i);
+	}
 }
 
 //=================================================================
 function exemple10()
 {   
 	retirerLesClasses();
+	let lesCartes = document.getElementsByTagName("li");
+
+	for(let i = 0; i < lesCartes.length; i++){
+		let sorte = tabSortes[randNumber(4)];
+		let numero = randNumber(13) + 1;
+		lesCartes[i].className = sorte + numero;
+	}
 }
 
 
